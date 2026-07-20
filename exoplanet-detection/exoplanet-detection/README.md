@@ -1,4 +1,4 @@
-# Exoplanet Vetting with Machine Learning 🪐
+# Exoplanet Vetting with Machine Learning 
 
 Classifying NASA Kepler transit signals as **confirmed exoplanets** vs
 **false positives** from physical transit, detection-statistic, and
