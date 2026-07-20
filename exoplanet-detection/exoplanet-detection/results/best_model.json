@@ -1,0 +1,5 @@
+{
+  "best_model": "XGBoost",
+  "selection_metric": "pr_auc (5-fold StratifiedGroupKFold)",
+  "scale_pos_weight": 1.7793103448275862
+}
